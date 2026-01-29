@@ -1,0 +1,24 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-[url(./assets/backgroundimg.jpg)] bg-no-repeat bg-cover h-screen">
+    <div class="nav h-30 w-screen bg-sky-800/40 flex items-center gap-2 pl-50">
+        <input type="text" id="city" placeholder="Enter City"
+            class="border-1 border-white hover:border-2 h-10 w-50 pl-5 text-white rounded-md">
+        <button id="search"
+            class="border-1 border-white h-10 pl-5 pr-5 bg-sky-800 hover:border-2 hover:text-white rounded-md">Search</button>
+    </div>
+    <div id="display" class="space-y-6 p-10">
+
+    </div>
+
+    <script src="./js/index.js"></script>
+</body>
+
+</html>
